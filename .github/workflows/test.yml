@@ -36,7 +36,7 @@ jobs:
             - name: Set up Python
               uses: actions/setup-python@v7
               with:
-                  python-version: "3.12"
+                  python-version: "3.x"
 
             - name: Install Modern GCC (C++23)
               run: |
@@ -66,7 +66,7 @@ jobs:
             - name: Set up Python
               uses: actions/setup-python@v7
               with:
-                  python-version: "3.12"
+                  python-version: "3.x"
 
             - name: Run make stats
               run: make stats

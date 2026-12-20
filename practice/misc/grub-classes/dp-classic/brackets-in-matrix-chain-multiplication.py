@@ -1,7 +1,7 @@
 class Solution:
 	def rec(self, l, r):
 		if (l == r):
-			self.res += f"{chr(ord("A") + l - 1)}"
+			self.res += f"{chr(ord('A') + l - 1)}"
 			return self.res
 		self.res += "("
 		self.rec(l, self.sol[l][r])

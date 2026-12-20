@@ -74,7 +74,7 @@ class TestCPTool(unittest.TestCase):
                 capture_output=True,
                 text=True
             )
-            self.assertEqual(res.returncode, 0)
+            self.assertEqual(res.returncode, 1)
             self.assertIn("[ WA ]", res.stdout)
 
 

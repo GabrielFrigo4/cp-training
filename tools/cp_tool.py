@@ -16,7 +16,8 @@ import difflib
 RESET = "\x1b[0m"
 BOLD = "\x1b[1m"
 GREEN = "\x1b[92m"
-RED = "\x1b[91m"
+_TTY = sys.stdout.isatty()
+RED = "\x1b[91m" if _TTY else ""
 YELLOW = "\x1b[93m"
 CYAN = "\x1b[96m"
 MAGENTA = "\x1b[95m"
@@ -163,7 +164,7 @@ def cmd_run(args):
         print(f"{GRAY}Compiling C++23...{RESET}")
         compile_cmd = [
             "g++", "-std=c++23", "-O2", "-Wall", "-Wextra",
-            "-Wl,-z,stack-size=268435456",
+            *(["-Wl,-z,stack-size=268435456"] if sys.platform.startswith("linux") else []),
             str(source_file), "-o", str(exe_file)
         ]
         res = subprocess.run(compile_cmd, capture_output=True, text=True)
@@ -218,7 +219,7 @@ def cmd_run(args):
 
     if proc.returncode != 0:
         print(f"\n{RED}{BOLD}[ RTE ] Runtime Error (exit code {proc.returncode}):{RESET}\n{proc.stderr}")
-        sys.exit(1)
+        sys.exit(proc.returncode)
 
     output = proc.stdout.strip()
 
@@ -240,6 +241,7 @@ def cmd_run(args):
                 tofile="actual_output"
             )
             print("".join(diff))
+            sys.exit(1)
 
 def cmd_clip(args):
     """Copy solution source code to clipboard."""

@@ -1,5 +1,5 @@
 # ----------------------------------------------------------------
-# Git Ignore: Competitive Computing Hub
+# Git Ignore: Sovereign Project Template
 # ----------------------------------------------------------------
 
 # ================================================================
@@ -101,40 +101,3 @@ vgcore.*
 *.asc
 id_rsa*
 id_ed25519*
-
-# ================================================================
-# PROJECT & STACK SPECIFIC ARTIFACTS
-# ================================================================
-!competitions/**/out/
-*.o
-*.obj
-*.slo
-*.lo
-*.a
-*.lib
-*.so
-*.dylib
-*.dll
-*.gch
-*.pch
-*.exe
-*.out
-*.app
-main
-test
-sol
-solution
-a.out
-*.venv/
-/target/
-**/*.rs.bk
-Cargo.lock
-output.txt
-actual.txt
-diff.txt
-.vscode/*
-!.vscode/settings.json
-!.vscode/tasks.json
-!.vscode/launch.json
-!.vscode/extensions.json
-.clangd/

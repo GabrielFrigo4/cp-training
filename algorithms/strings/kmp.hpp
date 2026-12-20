@@ -2,7 +2,7 @@
 #include <vector>
 #include <string>
 
-std::vector<int> prefix_function(const std::string& s) {
+inline std::vector<int> prefix_function(const std::string& s) {
     int n = (int)s.length();
     std::vector<int> pi(n);
     for (int i = 1; i < n; i++) {
@@ -14,7 +14,7 @@ std::vector<int> prefix_function(const std::string& s) {
     return pi;
 }
 
-std::vector<int> kmp_match(const std::string& text, const std::string& pattern) {
+inline std::vector<int> kmp_match(const std::string& text, const std::string& pattern) {
     std::string concat = pattern + '#' + text;
     std::vector<int> pi = prefix_function(concat);
     std::vector<int> occurrences;

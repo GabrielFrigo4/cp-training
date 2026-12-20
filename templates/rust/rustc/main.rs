@@ -1,15 +1,10 @@
-use std::env;
-use std::fs::File;
-use std::io::{BufRead, BufReader};
+use std::io::{self, Read};
 
 fn main() {
-	let args = env::args().collect::<Vec<String>>();
-	let input = &args[1];
-
-	let file = File::open(input).unwrap();
-	let reader = BufReader::new(file);
-
-	for line in reader.lines() {
-		let line = line.unwrap();
-	}
+    let mut input = String::new();
+    io::stdin().read_to_string(&mut input).expect("failed to read stdin");
+    let mut iter = input.split_whitespace();
+    if let Some(first) = iter.next() {
+        println!("{}", first);
+    }
 }

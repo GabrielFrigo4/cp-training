@@ -5,7 +5,7 @@
 [![Codeforces](https://img.shields.io/badge/Codeforces-Gerbunte-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white)](https://codeforces.com/profile/Gerbunte)
 [![GitHub](https://img.shields.io/badge/GitHub-GabrielFrigo4-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/GabrielFrigo4)
 [![Language](https://img.shields.io/badge/C%2B%2B-23-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)](templates/cpp/)
-[![Language](https://img.shields.io/badge/Python-3.12-3776AB?style=for-the-badge&logo=python&logoColor=white)](templates/python/)
+[![Language](https://img.shields.io/badge/Python-3.11+-3776AB?style=for-the-badge&logo=python&logoColor=white)](templates/python/)
 [![Language](https://img.shields.io/badge/Rust-Edition_2021-DEA584?style=for-the-badge&logo=rust&logoColor=white)](templates/rust/)
 [![Linux](https://img.shields.io/badge/Platform-Linux%20%2F%20GCC-FCC624?style=for-the-badge&logo=linux&logoColor=black)](docs/)
 [![Handbook](https://img.shields.io/badge/Handbook-Algorithms%20%26%20DS-8A2BE2?style=for-the-badge&logo=gitbook&logoColor=white)](HANDBOOK.md)
